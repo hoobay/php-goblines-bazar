@@ -1,0 +1,1 @@
+Objectif : Concevoir et développer un système de boutique en ligne spécialisée dans les objets gobelins (armes, potions, artefacts, etc.) en utilisant la programmation orientée objet en PHP.
